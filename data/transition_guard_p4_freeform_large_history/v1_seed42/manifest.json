@@ -1,0 +1,110 @@
+{
+  "configuration": {
+    "version": "p4-freeform-large-history-v1",
+    "seed": 42,
+    "sizes": [
+      9,
+      50,
+      100,
+      500,
+      1000
+    ],
+    "cases_per_size": 134,
+    "source": "/home/lukun/projects/paper_workflow/memform-code/outputs/freeform_item_audit/accepted_cases.jsonl",
+    "source_sha256": "20190f0f30d1a5bb69bec1b49cd4abbbc67300de6e9624468b005911d882b20f",
+    "mcq_bundle": "/home/lukun/projects/paper_workflow/memform-code/data/transition_guard_p4_large_history/v1_seed42",
+    "mcq_manifest_sha256": "257be48a29ce35ddbeccafe0f46d445067f5d23fb616fcae2df6316c82ab5fef",
+    "mcq_source_sha256": "f2dd71639b43a998d6b720fe2f258d0bb9452f567396f6979ef31e3482eaaa4a",
+    "generator_sha256": "30454c0178e112ca3ecdfe7f741f95cbea0072e12b4652f4b80abe4a18d23b88",
+    "cohort_sha256": "a6cd9e16245883a357f118fd475071d3c594abe81f7bc47274ca9ce81ce963b3",
+    "selection_rule": "shared_family_priority_then_seeded_hash_no_model_outcomes"
+  },
+  "files": {
+    "N100/cases.jsonl": {
+      "sha256": "9ee5f89b35afa706a9f73924ccbc9d5b434e3bbaa84257ae30c59758d6643a14",
+      "bytes": 7445232
+    },
+    "N100/selected_cases.json": {
+      "sha256": "15b6c516273f61d8a4cda35dd3576cfb619c0aff340bc4c15f54b8c0e29d5a90",
+      "bytes": 16919
+    },
+    "N100/selected_cases_16.json": {
+      "sha256": "6fcd5e2271f560dbe7ff4faa6d02547df86070863707f950aab49cc1ec26f6d3",
+      "bytes": 2351
+    },
+    "N100/selected_cases_32.json": {
+      "sha256": "0c1886175c46a6e57579799fdeb153f77c1e2080131f8a96218b363ce119bda6",
+      "bytes": 4307
+    },
+    "N1000/cases.jsonl": {
+      "sha256": "a08442e2a0752e641c349ad942f09b191760b01f1532bfa79ac002875dfb15e1",
+      "bytes": 53217212
+    },
+    "N1000/selected_cases.json": {
+      "sha256": "d2eec98e2b7bff1e43076658b7fbc4ce4b3be81eac51f95094c29aaa1e95b3ba",
+      "bytes": 16920
+    },
+    "N1000/selected_cases_16.json": {
+      "sha256": "68555264f03631efb500a745f3fdd7e09bdcaa83a112f41d5b7f4a6ef44feaef",
+      "bytes": 2352
+    },
+    "N1000/selected_cases_32.json": {
+      "sha256": "d027813134dd2d3db88b7822dd227d980e5f5123d7a7c30b4a08995ca0202700",
+      "bytes": 4308
+    },
+    "N50/cases.jsonl": {
+      "sha256": "8d301faa1628bfd15fe1360d20df50807f06d97c41a725e7af55a67f4789caf5",
+      "bytes": 4925718
+    },
+    "N50/selected_cases.json": {
+      "sha256": "231907f2059c96dfab33e48d5c4690632e15d35ffc4ef6d946a98ced3b44db71",
+      "bytes": 16918
+    },
+    "N50/selected_cases_16.json": {
+      "sha256": "307aba9854423c9cc2506c1853cf1a182954cf81d398940ea3598342cb25e19a",
+      "bytes": 2350
+    },
+    "N50/selected_cases_32.json": {
+      "sha256": "c9ebb0125372f62f6a0e16a9fdad2deeae2f7e66b16f2e8beb28ec150a52d91e",
+      "bytes": 4306
+    },
+    "N500/cases.jsonl": {
+      "sha256": "e825c74dad44e8a3006a4b01d8912657bf7a19a480b3f45b6d216115ed726b5a",
+      "bytes": 27795892
+    },
+    "N500/selected_cases.json": {
+      "sha256": "45af04bd87bf4cad4db9a6a1106212eaf03c3ed759a8b9b444af013722ae86f4",
+      "bytes": 16919
+    },
+    "N500/selected_cases_16.json": {
+      "sha256": "0699504dbe3eca4fbb6d564cfd7b244ab2cafe10aa376540a21d8f2a3edc1cae",
+      "bytes": 2351
+    },
+    "N500/selected_cases_32.json": {
+      "sha256": "e2b0ac868d3fa3d63d937bb570cf3f74ded17c0795e4f8cc2d20b6b1dd2f243c",
+      "bytes": 4307
+    },
+    "N9/cases.jsonl": {
+      "sha256": "d3981514f9fa3ba5dbe4b8d38760db5e77e7ed644c840acfbbc6fbab4c5d77e3",
+      "bytes": 2789605
+    },
+    "N9/selected_cases.json": {
+      "sha256": "10f8d6efb9c97f31b2bfc8af17ed0d14df956b1ab0b30f8ab0438868977f9adb",
+      "bytes": 16917
+    },
+    "N9/selected_cases_16.json": {
+      "sha256": "81fd14fe561f355891d3b6148358b8bd9e6cfb45ff02f272443955a6bc83ba97",
+      "bytes": 2349
+    },
+    "N9/selected_cases_32.json": {
+      "sha256": "edcfe94b6514a2ee61f22551cb99fd513d53091c04c9c5d2de13f0637bfb64e0",
+      "bytes": 4305
+    },
+    "README.md": {
+      "sha256": "3533fd02f43fb7561bf3ce6b2e499cdbaeaad2cc6a2e5d3e1787ab353111289d",
+      "bytes": 986
+    }
+  },
+  "semantic_status": "inherited_lexical_screening_not_independent_semantic_certification",
+  "model_calls": 0
+}

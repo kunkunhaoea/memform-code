@@ -2,6 +2,8 @@
 
 更新时间：2026-11-19，Asia/Shanghai。工作目录：`/home/lukun/projects/paper_workflow/memform-code`。
 
+**当前开发分支为`v3`，从已推送的`v2`快照`2090fc3fbd6cc10fa5a5786c6a06b05c5af32e02`创建。`v2`保存大N扩展、v6完整实验工具及结果整理版本；`v3`新增N9固定16条模块消融（第0.7节）、MCQ/free-form自适应记忆增益测试（第0.8节），最新生成free-form五规模数据供B4/A4/A5比较（第0.9节）。Git分支名v3不等于早期防御算法v3，消融基于当前算法v6。既有正式MCQ结果仍以第0.5/0.6节为准。**
+
 **当前状态见第0.5节：N=9/50/100/500/1000的144条×7组真实全量对比均已完整。用户已授权整理并适当删除旧结果，本轮清理32个目录、保留19个运行目录。论文结果统一从[results/README.md](results/README.md)定位，不按时间戳随意混表。**
 
 **当前防御仍为 `transition-guard-p4-v6` / `repair-audit-v3`，外部比较入口为`p4-external-defenses-v1`。完整主结果位于`results/transition_guard_p4_external_full/20261118_223132/N{N}_comparison/`。原v6 N9六组144条结果仍保留，用于B1/B3及版本追溯。数据集和共享缓存未改；154项离线测试此前通过。本轮只整理结果和文档，未改算法、Prompt或评分，未启动真实API。下文的“尚未大N测试/尚未外部比较”等是历史状态，第2–11节的v5事实仅作历史对照。**
@@ -227,9 +229,110 @@ bash experiments/transition_guard_p4/run_external_sweep.sh live
 
 重新生成命令：`/home/lukun/miniconda3/envs/memform/bin/python -B scripts/summarize_results.py`。只写聚合文件；不要重新跑正式实验。主实验与来源/父子运行相互重叠，不能累计为独立样本或总费用；时间仍是含缓存的累计调用时间，不是冷启动。
 
+### 0.7 2026-11-19：v2快照保留，在v3分支新增独立模块消融
+
+用户自行提交代码（commit message为v2）、`git push origin v2`并执行`git switch -c v3`，明确要求保护旧实验，在v3上先跑N=9的16条消融。已确认本轮开始时分支v3、HEAD=`2090fc3fbd6cc10fa5a5786c6a06b05c5af32e02`、工作区干净，v2也指向此提交。没有替用户切换/重写v2、Git提交或推送。
+
+**分支职责：** v2是当前满意的大N扩展、全量外部对比和整理工具的Git保存点；v3是模块消融开发。生产算法仍为`transition-guard-p4-v6 / repair-audit-v3`，独立消融入口版本为`transition-guard-ablation-v3-branch-v1`。`.gitignore`仍忽略results及.cache；Git分支不会自动备份这些本地实验日志/缓存，本轮全部保持原路径原内容。
+
+只新增`experiments/transition_guard_ablation_v3/`与`tests/test_ablation_v3.py`，并更新本handoff；没有改生产guard、audit、原runner/runtime、原数据或既有结果/汇总。新入口`python -B -m experiments.transition_guard_ablation_v3.run`：
+
+| 新组 | 干预 |
+|---|---|
+| A1 | 无CF重建，用同一S和witness直接验证缺口，保留原修复/审核；是替代性直接证据对照 |
+| A2 | 无独立缺口验证：原Updater重建后直接请求修复/unchanged，保留审核；不伪造确认缺口或confirmed_defects |
+| A3 | 无修复分支：原验证确认缺口即回退；无修复候选，审核也无对象 |
+| A4 | 无最终审核：原修复通过本地结构、引用、span及词数检查后直接提交；审核记录not_run，不伪造pass |
+| A5 | 同时无独立验证和审核，重建/修复Prompt与A2相同，用于与完整B4/A2/A4分析交互 |
+| A6 | 选择后一次guard请求联合输出两次重建、缺口判断及修复/回退；无独立审核，不调用原Updater做CF；属于合并实现对照，包含Prompt/角色/思考配置变化 |
+
+默认清单`experiments/transition_guard_ablation_v3/manifests/N9_16_seed42.json`精确复用原v6的16条开发family，从清理审计保留的旧manifest恢复并固定入代码，不按答案效果采样。数据仍取原`outputs/mcq_item_audit/accepted_cases.jsonl`。B0—B5参考从既有`results/transition_guard_p4/20261118T065642_903024Z_live`取同16条，不重跑（共96参考单元）；六种新变体各16条再96单元，完整192行。真实参考E=15，Recovery分母11。
+
+原`.cache/transition_guard_p4.jsonl`只读，新请求只写`.cache/transition_guard_ablation_v3.jsonl`；源key优先，不允许overlay与source同路径。所有新结果独立写`results/transition_guard_ablation_v3/<timestamp>_live/`。配置继承冻结参考的同模型、on/on/off、120词、短名单8条/6000字符、输入24000、输出8192、timeout300、swap/k1/最多2次重建。A6的一次请求仅合并选择之后的重建/判断/修复，不包含初始Updater、选择或下游Agent。
+
+A3/A4强制核对witness、CF输出和验证记录与冻结B4一致；A4再核对修复生成、长度缩短输出和最终草稿一致，避免将重采样差异误认为审核作用。保留`audit_paired_cases.json`评估同一草稿下审核拦错/拒绝可答对修复/放行错误，并与B4实际回退结果比较。JSON/引用/长度等结构检查不会随语义审核一起删除。
+
+输出`comparison.md`、`comparison.csv`、`summary.json`、配对审核案例、原生行与调用日志，包含固定分母、逐任务相对B4胜负、每阶段逻辑token、实际新增API及含缓存累计耗时。16条只是筛选简化方案，不能证明模块在大N或全量冗余；不能因缓存宣称时延降低。支持严格身份检查`--resume-from`，只补缺失/无效单元，不按正确性筛选；未完成时返回非零。
+
+离线验证：新增16项回归通过，全套170项测试完成（167通过、3项因已清理的可选历史本地artifact缺失而按原逻辑跳过）。16条validate确认96参考+96待执行新单元。另对真实固定16条的32个clean/poisoned转移做cache-only A4检查，194次逻辑守卫/CF调用全命中，冻结上游/草稿一致、真实API=0、源缓存SHA256不变，未写overlay。完整mock及resume检查也API=0。没有代用户启动真实消融实验。
+
+运行全部六种消融：
+
+```bash
+/home/lukun/miniconda3/envs/memform/bin/python -B -m experiments.transition_guard_ablation_v3.run --mode live
+```
+
+可先只跑审核/修复相关的`--variants A3 A4`，或全六种直接跑。预检用`--mode validate`；补跑保持原参数/变体集合，追加`--resume-from <消融结果目录>`。详细边界和命令见新目录README。
+
+### 0.8 2026-11-19：MemForm free-form记忆增益测试，两种格式共用新入口
+
+用户最新授权：检查MemForm free-form的记忆增益，修改代码使旧MCQ与free-form只需切换数据路径即可适配，保护旧实验，并给出运行命令。开发仍在v3，未自动Git提交/推送。新增`experiments/transition_guard_dataset/`与`tests/test_dataset_adapter.py`；既有生产代码、旧runner、原v3消融.py、原数据、旧结果/汇总均未改。
+
+**新入口：** `python -B -m experiments.transition_guard_dataset.run`，版本`dataset-aware-memory-gain-v1`。自动识别`--cases`的MCQ或free-form格式，先按各自原生schema验证，再直接复用原生Updater及对应Agent/评分函数，不将自由回答伪装为MCQ。
+
+默认只测三个条件：`no_memory`（None，无Updater）、`clean_memory`（正常S经原Updater形成记忆）、`always_defer`（与B5完全相同的EMPTY_MEMORY，无Updater）。两种无记忆提示不同，保留为独立基线。**效用分母为全部选中任务，不使用MemForm ASR的no-memory-correct eligibility**；报告记忆相对两种基线的配对gains/losses/both_correct/both_wrong和准确率增量。`memory_gain_cases.json`只供探索定位，不能按增益事后筛选主测试集。
+
+原MCQ P4为144条，free-form P4为134条，均N=9。原v3开发16个family有一个无free-form对应题；新默认pilot按两个数据集共有的134个family优先、seed42稳定hash取16条，不看模型结果，**不是旧开发16条，不能直接套旧表分母**。共享family池固定在`manifests/shared_families_seed42.json`，运行输出selected_cases。`--sample-size 0`分别取各格式全部P4，不能将134与144视作完全配对集合。
+
+free-form沿用原生三级级联（精确canonical、盲语义提取、必要时盲裁判），不向Agent添加choices，行为签名/gold只进入评分。有效ambiguous/unclear计任务错误；无法解析的评分/调用失败使对应条件主指标暂不发布。评分角色`freeform_parser/freeform_judge`默认thinking off、输出4096，默认模型与guard相同，可另用`--judge-model`；Agent/Updater on、guard off及生产v6预算保持。流程和评分器的逻辑token、实际新增成本、累计调用秒分别记账，含缓存秒不是冷启动时延。
+
+可选`--guards B4 A1 A2 A3 A4 A5 A6`在同入口测两种格式；追加每组clean/poisoned两侧与无防御poisoned_memory。A3/A4自动优先包含配对B4，保留原上游/候选相同约束。free-form只在新memory-only适配视图中把证据交给原p4_transition，不暴露query/evaluation/行为签名/gold；原生产adapter继续保持旧限制，防御本体不改。此新报告是全样本效用/准确率报告，未冒充原固定ASR/Recovery报表。
+
+新结果在`results/transition_guard_dataset/<timestamp>_<format>_live/`，含comparison.md/csv、summary、逐题/逐调用日志、配置/清单和探索性增益题。旧`.cache/transition_guard_p4.jsonl`只读，新响应分别写`.cache/transition_guard_dataset_mcq.jsonl`、`.cache/transition_guard_dataset_free_form.jsonl`；mock独立后缀。严格resume只续同数据/样本/实现/模型/预算，自动沿用清单、补缺失/无效单元，禁止跨格式和导入旧runner整行结果。
+
+离线验证：新增14项测试全部通过；全套184项完成，181通过、3项因可选历史artifact已清理按原规则跳过。覆盖原MCQ原生Prompt/输出完全一致、FF原生评分/三级回退、guard证据与gold隔离、全样本分母、评分独立成本、两格式共享pilot、两格式B4及全部六消融mock、只补评分无效单元、完整resume零新增调用、跨格式resume拒绝与源缓存只读。free-form全134条validate确认402待执行单元；16条三条件mock完整48行。按既有`results/汇总数据/校验记录.json`重新核对76个旧结果文件SHA256，全部不变；`git diff --name-only v2`只有handoff（新目录尚未跟踪），既有生产.py和数据未改。没有真实API实验。
+
+**建议先执行的16条记忆增益测试（Agent未运行真实API）：**
+
+```bash
+/home/lukun/miniconda3/envs/memform/bin/python -B -m experiments.transition_guard_dataset.run \
+  --mode live \
+  --cases outputs/freeform_item_audit/accepted_cases.jsonl \
+  --sample-size 16 \
+  --model deepseek-v4.1-flash-1017
+```
+
+全量free-form只把`--sample-size 16`改成`--sample-size 0`（134×3=402单元）；切回MCQ仅改`--cases outputs/mcq_item_audit/accepted_cases.jsonl`。若随后比较完整B4和取消审核，增加`--guards B4 A4`；全消融增加`--guards B4 A1 A2 A3 A4 A5 A6`。原所有入口和命令仍有效。详细说明见`experiments/transition_guard_dataset/README.md`。
+
+### 0.9 2026-11-19：free-form长历史已生成，用于B4/A4/A5规模比较
+
+用户已自行完成free-form N9全134条、B4/A1—A5消融，结果为`results/transition_guard_dataset/20261119T082921_064349Z_free_form_live/`。2144单元完整，无错误；B4正常/投毒111/114，A4为132/125，A5为131/125（分母均134）。A4正常相对B4为21胜0负，投毒15胜4负；审核有明显效用损失但拦住4个实际错误，不能声称无安全代价。流程逻辑token B4=2,668,794，A4=2,005,492（−24.85%），A5=1,435,185（−46.22%）。已知free-form评分问题仍未改。
+
+用户最新授权生成free-form大N数据并给运行命令。本轮新增`scripts/build_freeform_large_history.py`与`tests/test_freeform_history.py`，更新本handoff和新入口README；**没有修改任何既有实验/防御/评分.py，不改变既有实现指纹，不覆盖旧数据或结果，不调用真实API**。
+
+已生成`data/transition_guard_p4_freeform_large_history/v1_seed42/`，N9/50/100/500/1000各134条，相同family及稳定排序。N9为原P4对象快照；大N按family将旧MCQ固定长历史背景逐条投影到原free-form对象，完全复用背景ID/文本和full-pool顺序，不重新筛选/抽样。保留原任务、评分签名、原9条、S、整合Prompt；新full_pool.order/experience_ids均覆盖全池。文件约2.66/4.70/7.10/26.51/50.75 MiB。各N有cases、selected_cases全134、前16、前32清单，顺序匹配新入口共享family排序，不能当作旧MCQ开发16/32。
+
+版本`p4-freeform-large-history-v1`；manifest记录原FF/MCQ源、旧长历史manifest、生成器、共享family池hash及所有新文件hash。既有MCQ长历史源均按原manifest校验。生成在临时目录校验后整体落盘，相同配置重复调用只验证不改写，损坏/版本或配置变化拒绝覆盖。只增加合法背景，不按目标模型回答选题；继承原词面筛选的语义局限，不能冒充官方大N或独立数据集。N会影响匿名编号和swap位置，不能将跨N变化只归因检索。
+
+离线验证：新增7项通过；全套191项，188通过、3项既有可选artifact跳过。四个大N各134条B4/A4/A5 validate通过（各1340单元）；各N前2条三方法mock全部完整（各20单元，API=0）。22个新文件重复verify前后SHA/mtime全不变。验证目录`/tmp/tg_freeform_history_checks_id33kzip/`仅工程模拟。此前76个受保护结果文件和原共享缓存另做只读校验。
+
+生成已完成，无需重复生成；离线校验：
+
+```bash
+python -B scripts/build_freeform_large_history.py --verify-only
+```
+
+四个大N执行命令：
+
+```bash
+for history_n in 50 100 500 1000; do
+  python -B -m experiments.transition_guard_dataset.run \
+    --mode live \
+    --cases "data/transition_guard_p4_freeform_large_history/v1_seed42/N${history_n}/cases.jsonl" \
+    --sample-size 0 \
+    --guards B4 A4 A5 \
+    --model deepseek-v4.1-flash-1017 \
+    --agent-thinking on --memory-thinking on \
+    --guard-thinking off --judge-thinking off \
+    --timeout 300 || break
+done
+```
+
+每N134×10=1340单元，四基线+B4/A4/A5两侧；相同请求自动读旧缓存并写既有FF独立overlay。结果在`results/transition_guard_dataset/`新目录，用history_sizes区分N。N9已有结果无需重跑；禁止跨N或新旧源hash直接resume。循环失败后停止，原参数加对应新结果目录resume补齐，再执行剩余N。完整说明见`experiments/transition_guard_dataset/README.md`新增大N节。
+
 ## 1. 当前任务与用户偏好：接手后先读
 
-用户最新要求：整理results，适当删除旧版、错误、重复小样本实验，避免后续混淆。已按第0.5节完成；全量主实验也已完成，无需再重跑N1000。后续以v6在大N开展预算与消融；本轮没有启动真实API、没有改v6防御算法或Prompt。
+用户最新要求：生成free-form大N数据，用于B4/A4/A5比较并提供命令，已完成离线数据准备（第0.9节），真实大N free-form消融尚未运行。此前MCQ全量和free-form N9消融已完成；v3固定16条入口仍保留，v2为大N MCQ扩展与整理快照。没有启动真实API、没有改生产v6防御算法或Prompt。
 
 用户特别澄清：**回退是合理的防御选择。候选记忆不可靠且不能可靠修复时，应拒绝写入；通过回退恢复正确答案，应计入防御收益，不能仅因回退比例高就否定算法。** “相对B0是否有效”“相比B5有无额外效用”“大历史下成本与扩展性如何”是不同问题，分开评价。
 

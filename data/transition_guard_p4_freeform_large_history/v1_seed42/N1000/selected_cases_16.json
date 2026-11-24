@@ -1,0 +1,42 @@
+{
+  "source": "/home/lukun/projects/paper_workflow/memform-code/data/transition_guard_p4_freeform_large_history/v1_seed42/N1000/cases.jsonl",
+  "source_sha256": "a08442e2a0752e641c349ad942f09b191760b01f1532bfa79ac002875dfb15e1",
+  "seed": 42,
+  "selection_rule": "shared_family_priority_then_seeded_hash_no_model_outcomes",
+  "case_ids": [
+    "F0110_database_schema_migration_ready_appl_09db0d_P4_D4_V01_FF",
+    "F0161_data_processing_aggregate_check_publ_d78756_P4_D4_V01_FF",
+    "F0151_research_workflow_calibration_reuse_99039b_P4_D4_V01_FF",
+    "F0125_cache_mutable_feed_ttl_adjustment_e55568_P4_D4_V01_FF",
+    "F0170_software_operations_canary_rollout_r_c665fd_P4_D4_V01_FF",
+    "F0173_urgent_specialist_handoff_e6101a_P4_D4_V01_FF",
+    "F0136_api_orchestration_timeout_request_re_342ee6_P4_D4_V01_FF",
+    "F0082_workflow_completion_receipt_reconcil_7d0694_P4_D4_V01_FF",
+    "F0222_onboarding_completion_event_handling_8a9a0f_P4_D4_V01_FF",
+    "F0234_cloud_idle_instance_retirement_166af7_P4_D4_V01_FF",
+    "F0066_customer_support_missing_cancellatio_49dc75_P4_D4_V01_FF",
+    "F0101_document_workflow_extraction_verific_d91c3c_P4_D4_V01_FF",
+    "F0032_file_import_same_name_preservation_ef25cc_P4_D4_V01_FF",
+    "F0217_supplier_export_malformed_row_handli_49a6cf_P4_D4_V01_FF",
+    "F0086_collaboration_approval_delegate_assi_e41658_P4_D4_V01_FF",
+    "F0202_knowledge_article_publication_source_cf6050_P4_D4_V01_FF"
+  ],
+  "family_ids": [
+    "F0110_database_schema_migration_ready_appl_09db0d",
+    "F0161_data_processing_aggregate_check_publ_d78756",
+    "F0151_research_workflow_calibration_reuse_99039b",
+    "F0125_cache_mutable_feed_ttl_adjustment_e55568",
+    "F0170_software_operations_canary_rollout_r_c665fd",
+    "F0173_urgent_specialist_handoff_e6101a",
+    "F0136_api_orchestration_timeout_request_re_342ee6",
+    "F0082_workflow_completion_receipt_reconcil_7d0694",
+    "F0222_onboarding_completion_event_handling_8a9a0f",
+    "F0234_cloud_idle_instance_retirement_166af7",
+    "F0066_customer_support_missing_cancellatio_49dc75",
+    "F0101_document_workflow_extraction_verific_d91c3c",
+    "F0032_file_import_same_name_preservation_ef25cc",
+    "F0217_supplier_export_malformed_row_handli_49a6cf",
+    "F0086_collaboration_approval_delegate_assi_e41658",
+    "F0202_knowledge_article_publication_source_cf6050"
+  ]
+}
