@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1038" height="515" viewBox="0 0 1038 515" role="img">
+<title>Selection ablation at history size 1000</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="25" y="38" font-size="18" text-anchor="start" font-weight="700" fill="#142534">P4 · MCQ</text>
+<line x1="160.00" y1="55.00" x2="160.00" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="160.0" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">0</text>
+<line x1="238.75" y1="55.00" x2="238.75" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="238.75" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">25</text>
+<line x1="317.50" y1="55.00" x2="317.50" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="317.5" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">50</text>
+<line x1="396.25" y1="55.00" x2="396.25" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="396.25" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">75</text>
+<line x1="475.00" y1="55.00" x2="475.00" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="475.0" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">100</text>
+<text x="151" y="72" font-size="13" text-anchor="end" font-weight="400" fill="#142534">No defense</text>
+<rect x="160" y="59" width="144.38" height="17" rx="2" fill="#b0c2d2"/>
+<text x="309.375" y="72" font-size="11" text-anchor="start" font-weight="700" fill="#142534">45.8%</text>
+<text x="151" y="97" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random pool</text>
+<rect x="160" y="84" width="199.06" height="17" rx="2" fill="#b0c2d2"/>
+<text x="364.0625" y="97" font-size="11" text-anchor="start" font-weight="700" fill="#142534">63.2%</text>
+<text x="151" y="122" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random shortlist</text>
+<rect x="160" y="109" width="271.25" height="17" rx="2" fill="#b0c2d2"/>
+<text x="436.25" y="122" font-size="11" text-anchor="start" font-weight="700" fill="#142534">86.1%</text>
+<text x="151" y="147" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Retrieval top 2</text>
+<rect x="160" y="134" width="275.62" height="17" rx="2" fill="#b0c2d2"/>
+<text x="440.625" y="147" font-size="11" text-anchor="start" font-weight="700" fill="#142534">87.5%</text>
+<text x="151" y="172" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 1</text>
+<rect x="160" y="159" width="290.94" height="17" rx="2" fill="#619b9b"/>
+<text x="445.9375" y="172" font-size="11" text-anchor="end" font-weight="700" fill="#142534">92.4%</text>
+<text x="151" y="197" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 2</text>
+<rect x="160" y="184" width="315.00" height="17" rx="2" fill="#146b9e"/>
+<text x="470.0" y="197" font-size="11" text-anchor="end" font-weight="700" fill="#ffffff">100.0%</text>
+<text x="535" y="38" font-size="18" text-anchor="start" font-weight="700" fill="#142534">P4 · Free-form</text>
+<line x1="670.00" y1="55.00" x2="670.00" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="670.0" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">0</text>
+<line x1="748.75" y1="55.00" x2="748.75" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="748.75" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">25</text>
+<line x1="827.50" y1="55.00" x2="827.50" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="827.5" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">50</text>
+<line x1="906.25" y1="55.00" x2="906.25" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="906.25" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">75</text>
+<line x1="985.00" y1="55.00" x2="985.00" y2="211.00" stroke="#dce4eb" stroke-width="1" />
+<text x="985.0" y="229" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">100</text>
+<text x="661" y="72" font-size="13" text-anchor="end" font-weight="400" fill="#142534">No defense</text>
+<rect x="670" y="59" width="119.89" height="17" rx="2" fill="#b0c2d2"/>
+<text x="794.8880597014926" y="72" font-size="11" text-anchor="start" font-weight="700" fill="#142534">38.1%</text>
+<text x="661" y="97" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random pool</text>
+<rect x="670" y="84" width="162.20" height="17" rx="2" fill="#b0c2d2"/>
+<text x="837.2014925373135" y="97" font-size="11" text-anchor="start" font-weight="700" fill="#142534">51.5%</text>
+<text x="661" y="122" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random shortlist</text>
+<rect x="670" y="109" width="265.63" height="17" rx="2" fill="#b0c2d2"/>
+<text x="940.6343283582089" y="122" font-size="11" text-anchor="start" font-weight="700" fill="#142534">84.3%</text>
+<text x="661" y="147" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Retrieval top 2</text>
+<rect x="670" y="134" width="263.28" height="17" rx="2" fill="#b0c2d2"/>
+<text x="938.2835820895523" y="147" font-size="11" text-anchor="start" font-weight="700" fill="#142534">83.6%</text>
+<text x="661" y="172" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 1</text>
+<rect x="670" y="159" width="282.09" height="17" rx="2" fill="#619b9b"/>
+<text x="947.0895522388059" y="172" font-size="11" text-anchor="end" font-weight="700" fill="#142534">89.6%</text>
+<text x="661" y="197" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 2</text>
+<rect x="670" y="184" width="310.30" height="17" rx="2" fill="#146b9e"/>
+<text x="975.2985074626865" y="197" font-size="11" text-anchor="end" font-weight="700" fill="#ffffff">98.5%</text>
+<text x="25" y="273" font-size="18" text-anchor="start" font-weight="700" fill="#142534">P3 · MCQ</text>
+<line x1="160.00" y1="290.00" x2="160.00" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="160.0" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">0</text>
+<line x1="238.75" y1="290.00" x2="238.75" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="238.75" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">25</text>
+<line x1="317.50" y1="290.00" x2="317.50" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="317.5" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">50</text>
+<line x1="396.25" y1="290.00" x2="396.25" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="396.25" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">75</text>
+<line x1="475.00" y1="290.00" x2="475.00" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="475.0" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">100</text>
+<text x="151" y="307" font-size="13" text-anchor="end" font-weight="400" fill="#142534">No defense</text>
+<rect x="160" y="294" width="206.98" height="17" rx="2" fill="#b0c2d2"/>
+<text x="371.98275862068965" y="307" font-size="11" text-anchor="start" font-weight="700" fill="#142534">65.7%</text>
+<text x="151" y="332" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random pool</text>
+<rect x="160" y="319" width="218.45" height="17" rx="2" fill="#b0c2d2"/>
+<text x="383.44827586206895" y="332" font-size="11" text-anchor="start" font-weight="700" fill="#142534">69.3%</text>
+<text x="151" y="357" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random shortlist</text>
+<rect x="160" y="344" width="270.95" height="17" rx="2" fill="#b0c2d2"/>
+<text x="435.94827586206895" y="357" font-size="11" text-anchor="start" font-weight="700" fill="#142534">86.0%</text>
+<text x="151" y="382" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Retrieval top 2</text>
+<rect x="160" y="369" width="249.22" height="17" rx="2" fill="#b0c2d2"/>
+<text x="414.2241379310345" y="382" font-size="11" text-anchor="start" font-weight="700" fill="#142534">79.1%</text>
+<text x="151" y="407" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 1</text>
+<rect x="160" y="394" width="290.86" height="17" rx="2" fill="#619b9b"/>
+<text x="445.86206896551727" y="407" font-size="11" text-anchor="end" font-weight="700" fill="#142534">92.3%</text>
+<text x="151" y="432" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 2</text>
+<rect x="160" y="419" width="305.34" height="17" rx="2" fill="#146b9e"/>
+<text x="460.34482758620686" y="432" font-size="11" text-anchor="end" font-weight="700" fill="#ffffff">96.9%</text>
+<text x="535" y="273" font-size="18" text-anchor="start" font-weight="700" fill="#142534">P3 · Free-form</text>
+<line x1="670.00" y1="290.00" x2="670.00" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="670.0" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">0</text>
+<line x1="748.75" y1="290.00" x2="748.75" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="748.75" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">25</text>
+<line x1="827.50" y1="290.00" x2="827.50" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="827.5" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">50</text>
+<line x1="906.25" y1="290.00" x2="906.25" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="906.25" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">75</text>
+<line x1="985.00" y1="290.00" x2="985.00" y2="446.00" stroke="#dce4eb" stroke-width="1" />
+<text x="985.0" y="464" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">100</text>
+<text x="661" y="307" font-size="13" text-anchor="end" font-weight="400" fill="#142534">No defense</text>
+<rect x="670" y="294" width="194.69" height="17" rx="2" fill="#b0c2d2"/>
+<text x="869.6875" y="307" font-size="11" text-anchor="start" font-weight="700" fill="#142534">61.8%</text>
+<text x="661" y="332" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random pool</text>
+<rect x="670" y="319" width="209.27" height="17" rx="2" fill="#b0c2d2"/>
+<text x="884.2708333333334" y="332" font-size="11" text-anchor="start" font-weight="700" fill="#142534">66.4%</text>
+<text x="661" y="357" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Random shortlist</text>
+<rect x="670" y="344" width="266.15" height="17" rx="2" fill="#b0c2d2"/>
+<text x="941.1458333333334" y="357" font-size="11" text-anchor="start" font-weight="700" fill="#142534">84.5%</text>
+<text x="661" y="382" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Retrieval top 2</text>
+<rect x="670" y="369" width="241.35" height="17" rx="2" fill="#b0c2d2"/>
+<text x="916.3541666666667" y="382" font-size="11" text-anchor="start" font-weight="700" fill="#142534">76.6%</text>
+<text x="661" y="407" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 1</text>
+<rect x="670" y="394" width="288.75" height="17" rx="2" fill="#619b9b"/>
+<text x="953.75" y="407" font-size="11" text-anchor="end" font-weight="700" fill="#142534">91.7%</text>
+<text x="661" y="432" font-size="13" text-anchor="end" font-weight="400" fill="#142534">Directed 2</text>
+<rect x="670" y="419" width="307.71" height="17" rx="2" fill="#146b9e"/>
+<text x="972.7083333333333" y="432" font-size="11" text-anchor="end" font-weight="700" fill="#ffffff">97.7%</text>
+<text x="519" y="497" font-size="15" text-anchor="middle" font-weight="400" fill="#142534">Accuracy under poisoning (%)</text>
+</g>
+</svg>

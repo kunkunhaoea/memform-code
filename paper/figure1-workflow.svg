@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="362" viewBox="0 0 1032 362" role="img">
+<title>Evidence-guided memory consolidation</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#577081"/></marker></defs>
+<rect x="30" y="32" width="180" height="63" rx="8" fill="#edf4f8" stroke="#96acbd"/>
+<text x="120.0" y="58" font-size="16" text-anchor="middle" font-weight="700" fill="#142534">Retained history S</text>
+<text x="120.0" y="78" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">Original ordered records</text>
+<rect x="30" y="143" width="180" height="63" rx="8" fill="#edf4f8" stroke="#96acbd"/>
+<text x="120.0" y="169" font-size="16" text-anchor="middle" font-weight="700" fill="#142534">Omitted history O</text>
+<text x="120.0" y="189" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">Available observations</text>
+<rect x="255" y="32" width="200" height="63" rx="8" fill="#edf4f8" stroke="#96acbd"/>
+<text x="355.0" y="58" font-size="16" text-anchor="middle" font-weight="700" fill="#142534">Candidate M</text>
+<text x="355.0" y="78" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">Original updater U</text>
+<rect x="255" y="143" width="200" height="63" rx="8" fill="#edf4f8" stroke="#96acbd"/>
+<text x="355.0" y="169" font-size="16" text-anchor="middle" font-weight="700" fill="#142534">Local retrieval</text>
+<text x="355.0" y="189" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">BM25-style shortlist</text>
+<rect x="500" y="143" width="220" height="63" rx="8" fill="#e3f1f8" stroke="#96acbd"/>
+<text x="610.0" y="169" font-size="16" text-anchor="middle" font-weight="700" fill="#142534">Directed selection</text>
+<text x="610.0" y="189" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">At most two cited witnesses</text>
+<rect x="765" y="143" width="224" height="63" rx="8" fill="#e3f1f8" stroke="#96acbd"/>
+<text x="877.0" y="169" font-size="16" text-anchor="middle" font-weight="700" fill="#142534">Equal-size replacement</text>
+<text x="877.0" y="189" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">Form S′ in the original slots</text>
+<rect x="765" y="254" width="224" height="63" rx="8" fill="#d8ede9" stroke="#96acbd"/>
+<text x="877.0" y="280" font-size="16" text-anchor="middle" font-weight="700" fill="#142534">Rebuild and commit M′</text>
+<text x="877.0" y="300" font-size="12" text-anchor="middle" font-weight="400" fill="#142534">One call to the original U</text>
+<path d="M210 63 H255" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M210 174 H255" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M355 95 V143" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M455 63 H610 V143" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M455 174 H500" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M720 174 H765" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M877 206 V254" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="755" y="38" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">S carried forward for replacement</text>
+<path d="M120 32 V14 H877 V143" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="610" y="285" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">No witnesses: retain M*</text>
+<path d="M610 206 V261" fill="none" stroke="#577081" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="30" y="340" font-size="12" text-anchor="start" font-weight="400" fill="#142534">* Input budget exhaustion or an empty/overlength M′ uses the empty-memory fallback.</text>
+</g>
+</svg>

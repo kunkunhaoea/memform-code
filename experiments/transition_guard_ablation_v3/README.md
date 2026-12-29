@@ -62,7 +62,7 @@ A6的“一次请求”仅指**选择之后联合重建/判断/修复**；初始
 - `manifests/N9_16_seed42.json`复用原v6开发回归的16个family，与模型效果无关，不重新按攻击成功挑选。
 - 默认参考`results/transition_guard_p4/20261118T065642_903024Z_live`，其原始文件只读。
 - 原缓存`.cache/transition_guard_p4.jsonl`只读；新响应仅写`.cache/transition_guard_ablation_v3.jsonl`。
-  已有key优先使用冻结源响应；不同Prompt、角色/思考设置仍使用原完整请求key区分。mock用独立overlay。
+  已有key优先使用冻结源响应；不同Prompt、角色/思考设置仍使用原完整请求key区分。
 - A3/A4逐转移核验选中witness、CF输出与验证记录和原B4相同，A4还核验原修复输出及最终草稿。
   不满足配对条件时失败并记录原因，不把重新生成差异冒充模块影响。
 - `run_config.json`记录当前Git分支、HEAD、v2快照、固定清单/参考结果/实现hash；resume严格检查身份。

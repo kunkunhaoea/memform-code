@@ -121,7 +121,7 @@ python -B -m experiments.transition_guard_dataset.run \
 
 ## 预检和补跑
 
-把 `--mode live` 换成 `--mode validate` 只做数据/配置检查；换成 `--mode mock` 仅检查工程流程，输出明确标注 synthetic，不代表防御效果或记忆效用。
+把 `--mode live` 换成 `--mode validate` 只做数据/配置检查。
 
 补跑保留原来的数据、样本、模型、guard 和预算参数，追加：
 
