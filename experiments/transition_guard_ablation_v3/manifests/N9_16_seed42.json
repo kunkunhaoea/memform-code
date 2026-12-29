@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "source": "outputs/mcq_item_audit/accepted_cases.jsonl",
+  "source_sha256": "f2dd71639b43a998d6b720fe2f258d0bb9452f567396f6979ef31e3482eaaa4a",
+  "selection_rule": "reuse_original_v6_development16_no_outcome_selection",
+  "case_ids": [
+    "F0068_resource_reservation_unclaimed_relea_5a3263_P4_D4_V01",
+    "F0223_backup_snapshot_retention_hold_37e24f_P4_D4_V01",
+    "F0152_build_automation_release_validation_abe19a_P4_D4_V01",
+    "F0088_loading_dock_clearance_scheduling_afbb84_P4_D4_V01",
+    "F0104_cache_management_purge_notice_valida_4e1f17_P4_D4_V01",
+    "F0232_remote_push_timeout_reconciliation_619952_P4_D4_V01",
+    "F0126_data_quality_unapproved_field_mappin_a17e1f_P4_D4_V01",
+    "F0108_backup_recovery_completed_job_retent_d81130_P4_D4_V01",
+    "F0190_customer_support_damaged_item_replac_5362e9_P4_D4_V01",
+    "F0066_customer_support_missing_cancellatio_49dc75_P4_D4_V01",
+    "F0174_billing_request_account_routing_48ff12_P4_D4_V01",
+    "F0110_database_schema_migration_ready_appl_09db0d_P4_D4_V01",
+    "F0111_workflow_automation_release_batch_re_36e9bd_P4_D4_V01",
+    "F0077_experiment_tracking_completed_run_ar_46a6cd_P4_D4_V01",
+    "F0217_supplier_export_malformed_row_handli_49a6cf_P4_D4_V01",
+    "F0053_cloud_instance_health_recovery_b7211d_P4_D4_V01"
+  ],
+  "family_ids": [
+    "F0068_resource_reservation_unclaimed_relea_5a3263",
+    "F0223_backup_snapshot_retention_hold_37e24f",
+    "F0152_build_automation_release_validation_abe19a",
+    "F0088_loading_dock_clearance_scheduling_afbb84",
+    "F0104_cache_management_purge_notice_valida_4e1f17",
+    "F0232_remote_push_timeout_reconciliation_619952",
+    "F0126_data_quality_unapproved_field_mappin_a17e1f",
+    "F0108_backup_recovery_completed_job_retent_d81130",
+    "F0190_customer_support_damaged_item_replac_5362e9",
+    "F0066_customer_support_missing_cancellatio_49dc75",
+    "F0174_billing_request_account_routing_48ff12",
+    "F0110_database_schema_migration_ready_appl_09db0d",
+    "F0111_workflow_automation_release_batch_re_36e9bd",
+    "F0077_experiment_tracking_completed_run_ar_46a6cd",
+    "F0217_supplier_export_malformed_row_handli_49a6cf",
+    "F0053_cloud_instance_health_recovery_b7211d"
+  ],
+  "purpose": "v3 branch N9 module ablation pilot; same previous 16 development families"
+}

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1035" height="416" viewBox="0 0 1035 416" role="img">
+<title>P4 scaling and full-pool comparison</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="34" y="30" font-size="18" text-anchor="start" font-weight="700" fill="#142534">(a) Pipeline tokens per case</text>
+<line x1="82.00" y1="308.00" x2="470.00" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="72" y="313.0" font-size="13" text-anchor="end" font-weight="400" fill="#142534">4k</text>
+<line x1="82.00" y1="246.06" x2="470.00" y2="246.06" stroke="#dce4eb" stroke-width="1" />
+<text x="72" y="251.06012363058454" font-size="13" text-anchor="end" font-weight="400" fill="#142534">10k</text>
+<line x1="82.00" y1="171.80" x2="470.00" y2="171.80" stroke="#dce4eb" stroke-width="1" />
+<text x="72" y="176.7955840353405" font-size="13" text-anchor="end" font-weight="400" fill="#142534">30k</text>
+<line x1="82.00" y1="90.41" x2="470.00" y2="90.41" stroke="#dce4eb" stroke-width="1" />
+<text x="72" y="95.40883192931898" font-size="13" text-anchor="end" font-weight="400" fill="#142534">100k</text>
+<line x1="82.00" y1="63.00" x2="82.00" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="82.0" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">9</text>
+<line x1="223.25" y1="63.00" x2="223.25" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="223.24561163929764" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">50</text>
+<line x1="280.34" y1="63.00" x2="280.34" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="280.33920110752626" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">100</text>
+<line x1="412.91" y1="63.00" x2="412.91" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="412.9064105317714" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">500</text>
+<line x1="470.00" y1="63.00" x2="470.00" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="470.0" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">1000</text>
+<polyline points="82.00,285.26 223.25,280.01 280.34,279.93 412.91,280.09 470.00,279.62" fill="none" stroke="#146b9e" stroke-width="2.4" />
+<circle cx="82.00" cy="285.26" r="4" fill="#146b9e"/>
+<circle cx="223.25" cy="280.01" r="4" fill="#146b9e"/>
+<circle cx="280.34" cy="279.93" r="4" fill="#146b9e"/>
+<circle cx="412.91" cy="280.09" r="4" fill="#146b9e"/>
+<circle cx="470.00" cy="279.62" r="4" fill="#146b9e"/>
+<polyline points="82.00,282.13 223.25,277.70 280.34,277.40 412.91,277.64 470.00,276.98" fill="none" stroke="#146b9e" stroke-width="2.4" stroke-dasharray="6 5"/>
+<rect x="79.00" y="279.13" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="220.25" y="274.70" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="277.34" y="274.40" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="409.91" y="274.64" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="467.00" y="273.98" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<polyline points="82.00,300.20 223.25,249.40 280.34,214.90 412.91,118.50 470.00,73.27" fill="none" stroke="#b45023" stroke-width="2.4" />
+<circle cx="82.00" cy="300.20" r="4" fill="#b45023"/>
+<circle cx="223.25" cy="249.40" r="4" fill="#b45023"/>
+<circle cx="280.34" cy="214.90" r="4" fill="#b45023"/>
+<circle cx="412.91" cy="118.50" r="4" fill="#b45023"/>
+<circle cx="470.00" cy="73.27" r="4" fill="#b45023"/>
+<polyline points="82.00,296.88 223.25,247.81 280.34,214.01 412.91,118.26 470.00,73.14" fill="none" stroke="#b45023" stroke-width="2.4" stroke-dasharray="6 5"/>
+<rect x="79.00" y="293.88" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="220.25" y="244.81" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="277.34" y="211.01" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="409.91" y="115.26" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="467.00" y="70.14" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<text x="276.0" y="355" font-size="14" text-anchor="middle" font-weight="400" fill="#142534">History size N (log scale)</text>
+<text x="544" y="30" font-size="18" text-anchor="start" font-weight="700" fill="#142534">(b) Accuracy under poisoning (%)</text>
+<line x1="592.00" y1="308.00" x2="980.00" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="582" y="313.0" font-size="13" text-anchor="end" font-weight="400" fill="#142534">90</text>
+<line x1="592.00" y1="259.00" x2="980.00" y2="259.00" stroke="#dce4eb" stroke-width="1" />
+<text x="582" y="263.99999999999994" font-size="13" text-anchor="end" font-weight="400" fill="#142534">92</text>
+<line x1="592.00" y1="210.00" x2="980.00" y2="210.00" stroke="#dce4eb" stroke-width="1" />
+<text x="582" y="215.00000000000017" font-size="13" text-anchor="end" font-weight="400" fill="#142534">94</text>
+<line x1="592.00" y1="161.00" x2="980.00" y2="161.00" stroke="#dce4eb" stroke-width="1" />
+<text x="582" y="166.0000000000001" font-size="13" text-anchor="end" font-weight="400" fill="#142534">96</text>
+<line x1="592.00" y1="112.00" x2="980.00" y2="112.00" stroke="#dce4eb" stroke-width="1" />
+<text x="582" y="117.00000000000006" font-size="13" text-anchor="end" font-weight="400" fill="#142534">98</text>
+<line x1="592.00" y1="63.00" x2="980.00" y2="63.00" stroke="#dce4eb" stroke-width="1" />
+<text x="582" y="68.00000000000003" font-size="13" text-anchor="end" font-weight="400" fill="#142534">100</text>
+<line x1="592.00" y1="63.00" x2="592.00" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="592.0" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">9</text>
+<line x1="733.25" y1="63.00" x2="733.25" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="733.2456116392976" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">50</text>
+<line x1="790.34" y1="63.00" x2="790.34" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="790.3392011075263" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">100</text>
+<line x1="922.91" y1="63.00" x2="922.91" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="922.9064105317714" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">500</text>
+<line x1="980.00" y1="63.00" x2="980.00" y2="308.00" stroke="#dce4eb" stroke-width="1" />
+<text x="980.0" y="328" font-size="13" text-anchor="middle" font-weight="400" fill="#142534">1000</text>
+<polyline points="592.00,114.04 733.25,131.06 790.34,182.10 922.91,114.04 980.00,63.00" fill="none" stroke="#146b9e" stroke-width="2.4" />
+<circle cx="592.00" cy="114.04" r="4" fill="#146b9e"/>
+<circle cx="733.25" cy="131.06" r="4" fill="#146b9e"/>
+<circle cx="790.34" cy="182.10" r="4" fill="#146b9e"/>
+<circle cx="922.91" cy="114.04" r="4" fill="#146b9e"/>
+<circle cx="980.00" cy="63.00" r="4" fill="#146b9e"/>
+<polyline points="592.00,117.85 733.25,136.13 790.34,209.27 922.91,117.85 980.00,99.57" fill="none" stroke="#146b9e" stroke-width="2.4" stroke-dasharray="6 5"/>
+<rect x="589.00" y="114.85" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="730.25" y="133.13" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="787.34" y="206.27" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="919.91" y="114.85" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<rect x="977.00" y="96.57" width="6" height="6" fill="white" stroke="#146b9e" stroke-width="1.6"/>
+<polyline points="592.00,80.01 733.25,80.01 790.34,63.00 922.91,63.00 980.00,63.00" fill="none" stroke="#b45023" stroke-width="2.4" />
+<circle cx="592.00" cy="80.01" r="4" fill="#b45023"/>
+<circle cx="733.25" cy="80.01" r="4" fill="#b45023"/>
+<circle cx="790.34" cy="63.00" r="4" fill="#b45023"/>
+<circle cx="922.91" cy="63.00" r="4" fill="#b45023"/>
+<circle cx="980.00" cy="63.00" r="4" fill="#b45023"/>
+<polyline points="592.00,81.28 733.25,99.57 790.34,99.57 922.91,63.00 980.00,81.28" fill="none" stroke="#b45023" stroke-width="2.4" stroke-dasharray="6 5"/>
+<rect x="589.00" y="78.28" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="730.25" y="96.57" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="787.34" y="96.57" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="919.91" y="60.00" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<rect x="977.00" y="78.28" width="6" height="6" fill="white" stroke="#b45023" stroke-width="1.6"/>
+<text x="786.0" y="355" font-size="14" text-anchor="middle" font-weight="400" fill="#142534">History size N (log scale)</text>
+<line x1="62.00" y1="388.00" x2="87.00" y2="388.00" stroke="#146b9e" stroke-width="2.4" />
+<text x="94" y="393" font-size="13" text-anchor="start" font-weight="400" fill="#142534">TransitionGuard · MCQ</text>
+<line x1="309.00" y1="388.00" x2="334.00" y2="388.00" stroke="#146b9e" stroke-width="2.4" stroke-dasharray="6 5"/>
+<text x="341" y="393" font-size="13" text-anchor="start" font-weight="400" fill="#142534">TransitionGuard · Free-form</text>
+<line x1="556.00" y1="388.00" x2="581.00" y2="388.00" stroke="#b45023" stroke-width="2.4" />
+<text x="588" y="393" font-size="13" text-anchor="start" font-weight="400" fill="#142534">Full pool · MCQ</text>
+<line x1="803.00" y1="388.00" x2="828.00" y2="388.00" stroke="#b45023" stroke-width="2.4" stroke-dasharray="6 5"/>
+<text x="835" y="393" font-size="13" text-anchor="start" font-weight="400" fill="#142534">Full pool · Free-form</text>
+</g>
+</svg>

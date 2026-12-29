@@ -14,3 +14,15 @@ results/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
+# Local configuration and build artifacts
+.env.*
+!.env.example
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Derived P3 histories. Rebuild from the tracked accepted cases.
+data/transition_guard_p3_queryable_history/
